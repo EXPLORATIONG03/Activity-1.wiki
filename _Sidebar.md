@@ -3,6 +3,6 @@
 | SI.NO | Name |  age | gender|nationality  | Mobile number |photo|
 |-------|------|------|-------|-------------|---------------|-----|
 |1.|Olive|19|female|indian|7406941020|![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/olive%201.jpeg) |
-|2.|Devraj|19|male|indian|7411691357| |
+|2.|Devraj|19|male|indian|7411691357| ![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg)|
 |3.|Sohail|19|male|indian|9341686778| |
 |4.|earl|19|male|indian|9022118268| |
