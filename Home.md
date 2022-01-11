@@ -4,6 +4,6 @@ Welcome to the Activity-1 wiki!
 | Si.No | Name | Address | Photo | Hobbies | Sports |
 |-------|------|---------|-------|---------|--------|
 |1| Sohail S Madiwale| Club road, Belgaum| |Writing quotes and novels| Football, Badminton, Cricket, Throwball, Basketball, Handball|
-|2| Olive Drago| Hindwadi, Belgaum  | Playing Keyboard, Craft| Badminton, Basketball|
+|2| Olive Drago| Hindwadi, Belgaum | | Playing Keyboard, Craft| Badminton, Basketball|
 |3| Earl Rodrigues| Goa | ![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/31dd8ed2-7155-4c99-970e-d1cfd551b258%20-%20Copy.jpg?raw=true)| Drawing| Football| 
 |4| Devraj K Yalavigi |Sirsi| | Singing| Volleyball|
