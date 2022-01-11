@@ -1,0 +1,8 @@
+# EXPLORATION G03
+## Details about each member 
+| SI.NO | Name |  age | gender|nationality  | Mobile number |photo|
+|-------|------|------|-------|-------------|---------------|-----|
+|1.|Olive|19|female|indian|7406941020| |
+|2.|Devraj|19|male|indian|7411691357|
+|3.|Sohail|19|male|indian|9341686778|
+|4.|earl|19|male|indian|9022118268|
