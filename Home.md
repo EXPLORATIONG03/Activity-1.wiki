@@ -8,6 +8,6 @@ Welcome to the Activity-1 wiki!
 |3| Earl Rodrigues| Goa | ![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/31dd8ed2-7155-4c99-970e-d1cfd551b258%20-%20Copy.jpg?raw=true)| Drawing| Football| 
 |4| Devraj K Yalavigi |Sirsi|![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg) | Singing| Volleyball| 
 
-## 1.2 Our Experience 
+ 
 
 
